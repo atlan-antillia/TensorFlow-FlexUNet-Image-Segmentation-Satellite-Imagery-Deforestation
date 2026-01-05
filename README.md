@@ -112,7 +112,7 @@ As shown above, the number of images of train and valid datasets is large enough
 <h3>
 3 Train TensorflowFlexUNet Model
 </h3>
- We trained Deforestation TensorflowFlexUNet Model by using the following
+ We trained Deforestation TensorFlowFlexUNet Model by using the following
 <a href="./projects/TensorFlowFlexUNet/Deforestation/train_eval_infer.config"> <b>train_eval_infer.config</b></a> file. <br>
 Please move to ./projects/TensorFlowFlexUNet/Deforestation and run the following bat file.<br>
 <pre>
@@ -126,7 +126,7 @@ Please move to ./projects/TensorFlowFlexUNet/Deforestation and run the following
 
 <b>Model parameters</b><br>
 Defined a small <b>base_filters=16</b> and a large <b>base_kernels=(11,11)</b> for the first Conv Layer of Encoder Block of 
-<a href="./src/TensorflowFlexUNet.py">TensorflowFlexUNet.py</a> 
+<a href="./src/TensorFlowFlexUNet.py">TensorflowFlexUNet.py</a> 
 and a large num_layers (including a bridge between Encoder and Decoder Blocks).
 <pre>
 [model]
