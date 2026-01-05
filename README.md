@@ -126,7 +126,7 @@ Please move to ./projects/TensorFlowFlexUNet/Deforestation and run the following
 
 <b>Model parameters</b><br>
 Defined a small <b>base_filters=16</b> and a large <b>base_kernels=(11,11)</b> for the first Conv Layer of Encoder Block of 
-<a href="./src/TensorflowUNet.py">TensorflowUNet.py</a> 
+<a href="./src/TensorflowFlexUNet.py">TensorflowFlexUNet.py</a> 
 and a large num_layers (including a bridge between Encoder and Decoder Blocks).
 <pre>
 [model]
